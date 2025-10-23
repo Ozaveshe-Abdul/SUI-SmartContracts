@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@mysten/dapp-kit": "^0.18.0",
+    "@mysten/sui": "^1.38.0",
+    "@radix-ui/themes": "^3.2.1",
+    "react-spinners": "^0.17.0"
+  }
+}
